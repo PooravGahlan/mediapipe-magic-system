@@ -308,39 +308,7 @@ class App:
 
             # Particles
 
-            if self.show_particles:
-
-
-                if len(hands) > 0:
-
-                    point = hands[0][0]
-
-
-                    x = int(
-                        point[0] *
-                        frame.shape[1]
-                    )
-
-
-                    y = int(
-                        point[1] *
-                        frame.shape[0]
-                    )
-
-
-                    self.particles.emit(
-                        x,
-                        y
-                    )
-
-
-
-                self.particles.update()
-
-                self.particles.draw(
-                    frame
-                )
-
+            
 
 
             # Landmarks
